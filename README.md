@@ -2,6 +2,13 @@
 
 ## Update Log
 
+### v1.8 — December 16, 2026
+- Added 523 template-generated and conceptual question variants spanning all 30 topics.
+- Added multiple unknown-variable formats, symbolic rearrangements and conceptual alternatives.
+- Integrated variants into existing shuffled practice pools and repeat avoidance.
+- Preserved existing questions, filters and progress. Pools are finite; conceptual coverage varies by topic.
+
+
 ### v1.7.1 — December 16, 2026
 - Redesigned Practice Room settings with aligned dropdowns and responsive layout.
 - Replaced the misaligned checkbox with an accessible sage-green switch.
