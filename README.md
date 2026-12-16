@@ -2,6 +2,12 @@
 
 ## Update Log
 
+### v1.7.1 — December 16, 2026
+- Redesigned Practice Room settings with aligned dropdowns and responsive layout.
+- Replaced the misaligned checkbox with an accessible sage-green switch.
+- Preserved practice filtering and randomization behavior.
+
+
 ### v1.7 — December 16, 2026
 - Added dependent midterm and topic dropdowns in Practice Room.
 - Added randomized question variants and answer order, with repeat avoidance within each topic until its pool is exhausted.
