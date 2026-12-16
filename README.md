@@ -2,6 +2,13 @@
 
 ## Update Log
 
+### v1.6 — December 16, 2026
+- Added Study Guide with a guided learning loop and 60-minute study routine.
+- Added persistent, topic-specific self-assessed mastery checklists.
+- Linked final exam practice, existing index card builder and weak-area review.
+- Preserved the v1.5 Algebra Lab and existing progress storage.
+
+
 ### v1.5 — December 16, 2026
 - Added Algebra Lab with 26 equation families and 95 expandable question types.
 - Included variable definitions, symbolic rearrangements and numerical examples.
