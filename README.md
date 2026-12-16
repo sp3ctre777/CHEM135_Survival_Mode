@@ -2,6 +2,13 @@
 
 ## Update Log
 
+### v1.5 — December 16, 2026
+- Added Algebra Lab with 26 equation families and 95 expandable question types.
+- Included variable definitions, symbolic rearrangements and numerical examples.
+- Added equation search and sidebar navigation.
+- Preserved existing progress storage.
+
+
 ### v1.4 — December 16, 2026
 - Redesigned the sidebar toggle with a rounded chevron.
 - Collapsed navigation remains visible as an icon-only rail with tooltips.
