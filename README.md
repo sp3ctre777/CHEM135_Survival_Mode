@@ -2,6 +2,13 @@
 
 ## Update Log
 
+### v1.7 — December 16, 2026
+- Added dependent midterm and topic dropdowns in Practice Room.
+- Added randomized question variants and answer order, with repeat avoidance within each topic until its pool is exhausted.
+- Reused existing practice and mock questions and added 70 numerical variants across 10 topics.
+- Preserved topic-level progress tracking.
+
+
 ### v1.6 — December 16, 2026
 - Added Study Guide with a guided learning loop and 60-minute study routine.
 - Added persistent, topic-specific self-assessed mastery checklists.
